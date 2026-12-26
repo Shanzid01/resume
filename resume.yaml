@@ -1,0 +1,114 @@
+# Resume content rendered by resume.typ. Plain text only.
+
+name: Shanzid Shaiham
+headline: Senior Software Engineer based in Toronto, Canada.
+
+contact:
+  hello@shanzid.com: mailto:hello@shanzid.com
+  shanzid.com: https://shanzid.com
+  github.com/shanzid01: https://github.com/Shanzid01
+  linkedin.com/in/shanzid01: https://www.linkedin.com/in/shanzid01/
+
+# Terms automatically linked wherever they appear in the resume body.
+links:
+  Alpamayo: https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/
+  MagLev: https://www.usenix.org/conference/opml20/presentation/farabet
+  niftymints: https://niftymints.art
+
+experience:
+- org: NVIDIA
+  period: Feb 2023 - Present
+  title: Senior Software Engineer (IC4)
+  note: Building ML evaluation, validation, and AI infrastructure for Autonomous Vehicles (AV). Promoted twice (IC2 to IC4).
+  projects:
+  - name: Perception model validation platform
+    role: Technical Lead
+    period: 2026 - Present
+    points:
+    - >-
+      Led the migration of AV Perception determinism evaluation off NVIDIA's legacy ML workflow platform:
+      designed the architecture, won buy-in across Perception, test-platform, and infrastructure teams,
+      and drove implementation.
+    - >-
+      Took the Go, Temporal, Kubernetes, and AWS platform from pilot to production in three months, at
+      parity plus new features.
+    - >-
+      Delivered 2x faster runs with 65% less CPU, 59% less memory, and 90% less idle compute while improving
+      scalability.
+    - >-
+      Root-caused and fixed bugs across several teams' shared code behind ~85% of org-wide replay timeouts,
+      eliminating multi-hour CPU+GPU worker stalls and delayed validation results across hundreds of runs a day.
+    - >-
+      Designed and built the team's agentic development workflow, combining shared agent rules, CI-enforced
+      deterministic checks, and a custom sandboxed, credential-isolated AI code-review gate in CI; methods
+      later adopted by sister teams.
+  - name: AV model evaluation platform
+    role: Technical Lead
+    period: 2025 - Present
+    points:
+    - >-
+      One of three co-owners for architecture, performance, infra, and ops, scaling the service from zero to
+      hundreds of engineers evaluating NVIDIA's Alpamayo AV models and releases daily.
+    - >-
+      Designed and built the core Python/DuckDB data service on S3, PostgreSQL, and Terraform/AWS with
+      queued query execution and shared caching, powering interactive analytical queries across tens of
+      millions of evaluation metrics.
+    - >-
+      Led observability and developer tooling across Grafana/Sentry alerting, app analytics, performance
+      benchmarking, preview environments, and CI/CD; cut median CI from 23 to 5.5 minutes and enabled
+      self-serve shipping and debugging.
+    - >-
+      Built applied AI tooling for platform operations, including an on-call agent that autonomously triages
+      production alerts and creates patches (where allowed), cutting median triage-to-fix time from ~1 hour
+      to ~8 minutes.
+  - name: MagLev ML platform SDK and developer tooling
+    period: 2024 - 2025
+    points:
+    - >-
+      Co-architected NVIDIA AV's Python SDK (now the standard ML platform client) and owned its pluggable
+      authentication layer.
+    - >-
+      Established CI, testing, and release infrastructure supporting the AV Python SDK and CLI:
+      feature-parity and end-to-end test suites, protobuf validation, auto-generated API documentation,
+      and automated package releases.
+    - >-
+      Saved ~$250k/year in infrastructure and licensing costs by co-leading the AV org's on-prem to cloud
+      Weights & Biases migration, collaborating across the W&B team, AV engineering teams, IT, Security,
+      and Finance.
+  - name: DriveDebugger
+    role: Forward-Deployed Technical Lead
+    period: 2023 - 2024
+    points:
+    - >-
+      Led a SWAT team of four engineers onboarding AV teams to DriveDebugger, the org's primary sensor
+      visualization tool.
+    - >-
+      Embedded directly with AV teams to build full-stack features for cloud and in-car debugging, sitting
+      in test vehicles alongside AV engineers to observe their workflows firsthand and proactively resolve
+      unspoken bottlenecks.
+    - >-
+      Improved performance across the React/TypeScript UI and Go backend, such as cutting cloud video
+      bitrate by ~65% while raising playback resolution with adaptive streaming.
+    - >-
+      Built one of the org's first Retrieval-Augmented Generation (RAG) AI agents to generate custom
+      visualizations.
+
+earlier:
+- period: 2022 - 2023
+  org: niftymints
+  role: Founder
+  text: No-code NFT platform with 500k+ visitors and 10k+ registered users
+- period: 2021 - 2022
+  org: NVIDIA
+  role: Software Engineering Intern (2x)
+  text: ML platform web UI and sensor data visualizations
+- period: 2020 - 2021
+  org: Ubisoft Montréal
+  role: Tools Programmer (Intern, then part-time)
+  text: Map editor tools for game teams
+
+education:
+  period: 2019 - 2022
+  school: McGill University
+  degree: Bachelor's in Computer Science and Statistics (ML focus)
+  details: CGPA 3.81/4.00
