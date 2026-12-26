@@ -17,4 +17,4 @@ make watch                   # rebuild on save
 
 ## CI
 
-`.github/workflows/build.yml` compiles the PDF reproducibly on every push and pull request and publishes a content-addressed release (tagged by the PDF's short SHA-256) on `main`.
+`.github/workflows/build.yml` compiles the PDF reproducibly on every push and pull request. On `main`, it publishes a content-addressed release (tagged by the PDF's short SHA-256) and deploys the PDF to GitHub Pages for inline browser viewing.
